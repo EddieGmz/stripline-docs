@@ -60,6 +60,12 @@ export default function GettingStarted() {
           parts on every strip.
         </li>
         <li>
+          The <b>power button</b> in the top bar bypasses every channel strip
+          at once, to compare with the unprocessed mix. It lights amber while
+          on; press it again to bring the strips back. Bypass isn't saved
+          with the project.
+        </li>
+        <li>
           <b>Tracks</b> chooses which tracks are on the console. Alt-click a
           track to show only that one.
         </li>
